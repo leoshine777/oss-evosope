@@ -1,0 +1,72 @@
+{
+  "black": {
+    "cold": 2.445,
+    "warm": 0.885,
+    "commits_total": 2530,
+    "commits_non_merge": 2528,
+    "authors_email": 651,
+    "authors_name": 643,
+    "files_tracked": 579,
+    "span_years": 8.71,
+    "last_commit": "2026-11-27T21:47:03+00:00",
+    "head": "573c81eb4628d376165c6c4f6e2893801c150d0f",
+    "health": 89.6,
+    "grade": "A"
+  },
+  "flask": {
+    "cold": 2.286,
+    "warm": 0.979,
+    "commits_total": 5566,
+    "commits_non_merge": 3832,
+    "authors_email": 871,
+    "authors_name": 858,
+    "files_tracked": 236,
+    "span_years": 16.57,
+    "last_commit": "2026-10-30T15:05:20+00:00",
+    "head": "49943b5a94413a530761350f04e896f76e8d620e",
+    "health": 53.4,
+    "grade": "C"
+  },
+  "requests": {
+    "cold": 2.043,
+    "warm": 0.999,
+    "commits_total": 6496,
+    "commits_non_merge": 4884,
+    "authors_email": 794,
+    "authors_name": 780,
+    "files_tracked": 130,
+    "span_years": 15.7,
+    "last_commit": "2026-10-26T17:14:41+00:00",
+    "head": "3c7baaa05ab4aa49cc819ce3a819d260de19c157",
+    "health": 64.0,
+    "grade": "C"
+  },
+  "rich": {
+    "cold": 2.376,
+    "warm": 0.844,
+    "commits_total": 4470,
+    "commits_non_merge": 3394,
+    "authors_email": 302,
+    "authors_name": 292,
+    "files_tracked": 553,
+    "span_years": 7.0,
+    "last_commit": "2026-11-07T11:26:07+00:00",
+    "head": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+    "health": 65.8,
+    "grade": "B"
+  },
+  "tqdm": {
+    "cold": 1.279,
+    "warm": 0.716,
+    "commits_total": 2132,
+    "commits_non_merge": 1822,
+    "authors_email": 149,
+    "authors_name": 146,
+    "files_tracked": 109,
+    "span_years": 12.88,
+    "last_commit": "2026-09-11T07:09:56+00:00",
+    "head": "9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+    "health": 58.6,
+    "grade": "C"
+  }
+}
