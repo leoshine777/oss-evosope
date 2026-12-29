@@ -1,0 +1,13 @@
+{
+  "college": "软件学院",
+  "major": "软件工程",
+  "advisor": "×××",
+  "reviewer": "×××",
+  "date": "2026 年 12 月",
+  "members": [
+    { "name": "成员A", "student_id": "2023××××××" },
+    { "name": "成员B", "student_id": "2023××××××" },
+    { "name": "成员C", "student_id": "2023××××××" },
+    { "name": "成员D", "student_id": "2023××××××" }
+  ]
+}
