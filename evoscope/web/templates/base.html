@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}OSS-EvoScope{% endblock %} · 开源仓库演化分析平台</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="{{ url_for('index') }}">
+        <span class="brand-mark">E</span>
+        <span class="brand-text">
+          <strong>OSS-EvoScope</strong>
+          <small>开源仓库演化分析平台</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="{{ url_for('index') }}" class="{{ 'active' if active == 'overview' else '' }}">仓库概览</a>
+        <a href="{{ url_for('compare_page') }}" class="{{ 'active' if active == 'compare' else '' }}">横向对比</a>
+        <a href="/api/repos" target="_blank" rel="noopener">REST API</a>
+      </nav>
+      <div class="topbar-meta">{{ repo_count }} 个仓库</div>
+    </div>
+  </header>
+
+  <main class="page">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>OSS-EvoScope v1.0 · 开源软件基础课程大作业</span>
+      <span>数据来源：Git 提交历史，本地离线分析</span>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='vendor/echarts.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
