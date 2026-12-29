@@ -1,0 +1,2311 @@
+{
+ "schema_version": 1,
+ "tool_version": "1.0.0",
+ "generated_at": "2026-11-29T05:27:00.819405+00:00",
+ "elapsed_seconds": 0.716,
+ "repo": {
+  "name": "tqdm",
+  "path": "D:\\Codex\\开源软件\\_work\\repos\\tqdm",
+  "head": "9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+  "branch": "master",
+  "commit_count": 2132,
+  "first_commit_time": "2013-10-26T18:50:04+00:00",
+  "last_commit_time": "2026-09-11T07:09:56+00:00",
+  "tags": 175,
+  "tracked_files": 109,
+  "is_shallow": false
+ },
+ "overview": {
+  "commits_total": 2132,
+  "commits_non_merge": 1822,
+  "merge_commits": 310,
+  "authors": 146,
+  "files_tracked": 109,
+  "files_touched": 180,
+  "first_commit": "2013-10-26T18:50:04+00:00",
+  "last_commit": "2026-09-11T07:09:56+00:00",
+  "span_years": 12.88,
+  "tags": 175,
+  "recent_tags_24m": 14,
+  "avg_commits_per_year": 141.5,
+  "head": "9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+  "branch": "master",
+  "is_shallow": false,
+  "with_stats": true,
+  "languages": {
+   "total": 109,
+   "languages": [
+    {
+     "name": "Python",
+     "files": 68,
+     "share": 0.6239
+    },
+    {
+     "name": "其他",
+     "files": 16,
+     "share": 0.1468
+    },
+    {
+     "name": "YAML",
+     "files": 10,
+     "share": 0.0917
+    },
+    {
+     "name": "Markdown",
+     "files": 9,
+     "share": 0.0826
+    },
+    {
+     "name": "reStructuredText",
+     "files": 2,
+     "share": 0.0183
+    },
+    {
+     "name": "JSON",
+     "files": 2,
+     "share": 0.0183
+    },
+    {
+     "name": "TOML",
+     "files": 1,
+     "share": 0.0092
+    },
+    {
+     "name": "Shell",
+     "files": 1,
+     "share": 0.0092
+    }
+   ]
+  }
+ },
+ "activity": {
+  "population": 1822,
+  "first_commit": "2013-10-26T18:50:04+00:00",
+  "last_commit": "2026-09-11T07:04:23+00:00",
+  "span_days": 4704,
+  "active_days": 624,
+  "months": 156,
+  "commits_per_month": 11.68,
+  "median_commits_per_month": 5.0,
+  "recent_12m_commits": 87,
+  "previous_12m_commits": 20,
+  "growth_ratio": 3.35,
+  "peak_month": {
+   "month": "2015-10",
+   "commits": 90
+  },
+  "bursts": [
+   {
+    "month": "2015-10",
+    "commits": 90,
+    "z": 11.47
+   },
+   {
+    "month": "2020-07",
+    "commits": 84,
+    "z": 10.66
+   },
+   {
+    "month": "2019-11",
+    "commits": 69,
+    "z": 8.63
+   },
+   {
+    "month": "2015-11",
+    "commits": 64,
+    "z": 7.96
+   },
+   {
+    "month": "2019-08",
+    "commits": 57,
+    "z": 7.01
+   },
+   {
+    "month": "2016-01",
+    "commits": 53,
+    "z": 6.48
+   },
+   {
+    "month": "2020-10",
+    "commits": 47,
+    "z": 5.67
+   },
+   {
+    "month": "2020-01",
+    "commits": 44,
+    "z": 5.26
+   }
+  ],
+  "slope_per_month": -0.0683,
+  "by_weekday": {
+   "0": 265,
+   "1": 187,
+   "2": 184,
+   "3": 227,
+   "4": 271,
+   "5": 320,
+   "6": 368
+  },
+  "yearly": {
+   "2013": 5,
+   "2014": 20,
+   "2015": 268,
+   "2016": 233,
+   "2017": 96,
+   "2018": 153,
+   "2019": 297,
+   "2020": 387,
+   "2021": 164,
+   "2022": 29,
+   "2023": 39,
+   "2024": 41,
+   "2025": 3,
+   "2026": 87
+  }
+ },
+ "monthly": [
+  {
+   "month": "2013-10",
+   "commits": 5,
+   "insertions": 181,
+   "deletions": 0,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2013-11",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2013-12",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-01",
+   "commits": 8,
+   "insertions": 63,
+   "deletions": 26,
+   "authors": 4,
+   "fix_commits": 2
+  },
+  {
+   "month": "2014-02",
+   "commits": 12,
+   "insertions": 110,
+   "deletions": 13,
+   "authors": 2,
+   "fix_commits": 4
+  },
+  {
+   "month": "2014-03",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-04",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-05",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-06",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-07",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-08",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-09",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-10",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-11",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2014-12",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-01",
+   "commits": 1,
+   "insertions": 4,
+   "deletions": 3,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-02",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-03",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-04",
+   "commits": 4,
+   "insertions": 43,
+   "deletions": 12,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-05",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-06",
+   "commits": 40,
+   "insertions": 1109,
+   "deletions": 633,
+   "authors": 3,
+   "fix_commits": 6
+  },
+  {
+   "month": "2015-07",
+   "commits": 16,
+   "insertions": 516,
+   "deletions": 287,
+   "authors": 3,
+   "fix_commits": 8
+  },
+  {
+   "month": "2015-08",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2015-09",
+   "commits": 15,
+   "insertions": 867,
+   "deletions": 417,
+   "authors": 1,
+   "fix_commits": 5
+  },
+  {
+   "month": "2015-10",
+   "commits": 90,
+   "insertions": 1852,
+   "deletions": 848,
+   "authors": 3,
+   "fix_commits": 27
+  },
+  {
+   "month": "2015-11",
+   "commits": 64,
+   "insertions": 2604,
+   "deletions": 1785,
+   "authors": 2,
+   "fix_commits": 16
+  },
+  {
+   "month": "2015-12",
+   "commits": 38,
+   "insertions": 1695,
+   "deletions": 534,
+   "authors": 4,
+   "fix_commits": 9
+  },
+  {
+   "month": "2016-01",
+   "commits": 53,
+   "insertions": 1324,
+   "deletions": 1013,
+   "authors": 6,
+   "fix_commits": 24
+  },
+  {
+   "month": "2016-02",
+   "commits": 7,
+   "insertions": 95,
+   "deletions": 59,
+   "authors": 2,
+   "fix_commits": 1
+  },
+  {
+   "month": "2016-03",
+   "commits": 5,
+   "insertions": 18,
+   "deletions": 22,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2016-04",
+   "commits": 30,
+   "insertions": 814,
+   "deletions": 352,
+   "authors": 3,
+   "fix_commits": 10
+  },
+  {
+   "month": "2016-05",
+   "commits": 25,
+   "insertions": 584,
+   "deletions": 223,
+   "authors": 2,
+   "fix_commits": 6
+  },
+  {
+   "month": "2016-06",
+   "commits": 13,
+   "insertions": 440,
+   "deletions": 388,
+   "authors": 3,
+   "fix_commits": 3
+  },
+  {
+   "month": "2016-07",
+   "commits": 24,
+   "insertions": 482,
+   "deletions": 290,
+   "authors": 4,
+   "fix_commits": 5
+  },
+  {
+   "month": "2016-08",
+   "commits": 16,
+   "insertions": 518,
+   "deletions": 296,
+   "authors": 5,
+   "fix_commits": 5
+  },
+  {
+   "month": "2016-09",
+   "commits": 12,
+   "insertions": 223,
+   "deletions": 73,
+   "authors": 3,
+   "fix_commits": 6
+  },
+  {
+   "month": "2016-10",
+   "commits": 26,
+   "insertions": 442,
+   "deletions": 165,
+   "authors": 4,
+   "fix_commits": 6
+  },
+  {
+   "month": "2016-11",
+   "commits": 8,
+   "insertions": 466,
+   "deletions": 334,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2016-12",
+   "commits": 14,
+   "insertions": 274,
+   "deletions": 175,
+   "authors": 4,
+   "fix_commits": 6
+  },
+  {
+   "month": "2017-01",
+   "commits": 16,
+   "insertions": 524,
+   "deletions": 410,
+   "authors": 3,
+   "fix_commits": 5
+  },
+  {
+   "month": "2017-02",
+   "commits": 1,
+   "insertions": 1,
+   "deletions": 1,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2017-03",
+   "commits": 3,
+   "insertions": 60,
+   "deletions": 27,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2017-04",
+   "commits": 1,
+   "insertions": 5,
+   "deletions": 3,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2017-05",
+   "commits": 16,
+   "insertions": 409,
+   "deletions": 200,
+   "authors": 2,
+   "fix_commits": 4
+  },
+  {
+   "month": "2017-06",
+   "commits": 4,
+   "insertions": 13,
+   "deletions": 12,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2017-07",
+   "commits": 11,
+   "insertions": 406,
+   "deletions": 95,
+   "authors": 4,
+   "fix_commits": 3
+  },
+  {
+   "month": "2017-08",
+   "commits": 3,
+   "insertions": 157,
+   "deletions": 133,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2017-09",
+   "commits": 17,
+   "insertions": 321,
+   "deletions": 229,
+   "authors": 2,
+   "fix_commits": 2
+  },
+  {
+   "month": "2017-10",
+   "commits": 19,
+   "insertions": 185,
+   "deletions": 155,
+   "authors": 2,
+   "fix_commits": 6
+  },
+  {
+   "month": "2017-11",
+   "commits": 3,
+   "insertions": 19,
+   "deletions": 15,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2017-12",
+   "commits": 2,
+   "insertions": 5,
+   "deletions": 5,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2018-01",
+   "commits": 6,
+   "insertions": 199,
+   "deletions": 134,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2018-02",
+   "commits": 4,
+   "insertions": 15,
+   "deletions": 11,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2018-03",
+   "commits": 15,
+   "insertions": 460,
+   "deletions": 325,
+   "authors": 3,
+   "fix_commits": 5
+  },
+  {
+   "month": "2018-04",
+   "commits": 35,
+   "insertions": 573,
+   "deletions": 389,
+   "authors": 2,
+   "fix_commits": 6
+  },
+  {
+   "month": "2018-05",
+   "commits": 10,
+   "insertions": 85,
+   "deletions": 41,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2018-06",
+   "commits": 3,
+   "insertions": 20,
+   "deletions": 8,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2018-07",
+   "commits": 4,
+   "insertions": 68,
+   "deletions": 17,
+   "authors": 2,
+   "fix_commits": 1
+  },
+  {
+   "month": "2018-08",
+   "commits": 15,
+   "insertions": 259,
+   "deletions": 107,
+   "authors": 6,
+   "fix_commits": 3
+  },
+  {
+   "month": "2018-09",
+   "commits": 35,
+   "insertions": 490,
+   "deletions": 419,
+   "authors": 5,
+   "fix_commits": 6
+  },
+  {
+   "month": "2018-10",
+   "commits": 19,
+   "insertions": 483,
+   "deletions": 381,
+   "authors": 2,
+   "fix_commits": 3
+  },
+  {
+   "month": "2018-11",
+   "commits": 3,
+   "insertions": 5,
+   "deletions": 4,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2018-12",
+   "commits": 4,
+   "insertions": 1691,
+   "deletions": 477,
+   "authors": 3,
+   "fix_commits": 0
+  },
+  {
+   "month": "2019-01",
+   "commits": 37,
+   "insertions": 2884,
+   "deletions": 1681,
+   "authors": 2,
+   "fix_commits": 5
+  },
+  {
+   "month": "2019-02",
+   "commits": 28,
+   "insertions": 1196,
+   "deletions": 691,
+   "authors": 4,
+   "fix_commits": 4
+  },
+  {
+   "month": "2019-03",
+   "commits": 23,
+   "insertions": 370,
+   "deletions": 178,
+   "authors": 3,
+   "fix_commits": 5
+  },
+  {
+   "month": "2019-04",
+   "commits": 4,
+   "insertions": 82,
+   "deletions": 8,
+   "authors": 4,
+   "fix_commits": 2
+  },
+  {
+   "month": "2019-05",
+   "commits": 17,
+   "insertions": 1452,
+   "deletions": 1314,
+   "authors": 1,
+   "fix_commits": 2
+  },
+  {
+   "month": "2019-06",
+   "commits": 8,
+   "insertions": 54,
+   "deletions": 43,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2019-07",
+   "commits": 7,
+   "insertions": 62,
+   "deletions": 19,
+   "authors": 5,
+   "fix_commits": 3
+  },
+  {
+   "month": "2019-08",
+   "commits": 57,
+   "insertions": 3699,
+   "deletions": 3435,
+   "authors": 2,
+   "fix_commits": 17
+  },
+  {
+   "month": "2019-09",
+   "commits": 6,
+   "insertions": 43,
+   "deletions": 26,
+   "authors": 2,
+   "fix_commits": 2
+  },
+  {
+   "month": "2019-10",
+   "commits": 17,
+   "insertions": 194,
+   "deletions": 120,
+   "authors": 2,
+   "fix_commits": 8
+  },
+  {
+   "month": "2019-11",
+   "commits": 69,
+   "insertions": 1003,
+   "deletions": 461,
+   "authors": 4,
+   "fix_commits": 17
+  },
+  {
+   "month": "2019-12",
+   "commits": 24,
+   "insertions": 191,
+   "deletions": 67,
+   "authors": 1,
+   "fix_commits": 7
+  },
+  {
+   "month": "2020-01",
+   "commits": 44,
+   "insertions": 674,
+   "deletions": 283,
+   "authors": 2,
+   "fix_commits": 6
+  },
+  {
+   "month": "2020-02",
+   "commits": 9,
+   "insertions": 32,
+   "deletions": 31,
+   "authors": 3,
+   "fix_commits": 3
+  },
+  {
+   "month": "2020-03",
+   "commits": 34,
+   "insertions": 920,
+   "deletions": 424,
+   "authors": 2,
+   "fix_commits": 14
+  },
+  {
+   "month": "2020-04",
+   "commits": 34,
+   "insertions": 519,
+   "deletions": 216,
+   "authors": 4,
+   "fix_commits": 7
+  },
+  {
+   "month": "2020-05",
+   "commits": 17,
+   "insertions": 431,
+   "deletions": 85,
+   "authors": 4,
+   "fix_commits": 3
+  },
+  {
+   "month": "2020-06",
+   "commits": 16,
+   "insertions": 160,
+   "deletions": 56,
+   "authors": 1,
+   "fix_commits": 4
+  },
+  {
+   "month": "2020-07",
+   "commits": 84,
+   "insertions": 1714,
+   "deletions": 789,
+   "authors": 3,
+   "fix_commits": 9
+  },
+  {
+   "month": "2020-08",
+   "commits": 5,
+   "insertions": 49,
+   "deletions": 28,
+   "authors": 2,
+   "fix_commits": 2
+  },
+  {
+   "month": "2020-09",
+   "commits": 32,
+   "insertions": 597,
+   "deletions": 237,
+   "authors": 2,
+   "fix_commits": 12
+  },
+  {
+   "month": "2020-10",
+   "commits": 47,
+   "insertions": 9261,
+   "deletions": 9312,
+   "authors": 4,
+   "fix_commits": 12
+  },
+  {
+   "month": "2020-11",
+   "commits": 36,
+   "insertions": 1072,
+   "deletions": 1159,
+   "authors": 1,
+   "fix_commits": 2
+  },
+  {
+   "month": "2020-12",
+   "commits": 29,
+   "insertions": 595,
+   "deletions": 915,
+   "authors": 1,
+   "fix_commits": 7
+  },
+  {
+   "month": "2021-01",
+   "commits": 36,
+   "insertions": 1476,
+   "deletions": 1198,
+   "authors": 4,
+   "fix_commits": 11
+  },
+  {
+   "month": "2021-02",
+   "commits": 29,
+   "insertions": 320,
+   "deletions": 195,
+   "authors": 1,
+   "fix_commits": 9
+  },
+  {
+   "month": "2021-03",
+   "commits": 32,
+   "insertions": 972,
+   "deletions": 361,
+   "authors": 5,
+   "fix_commits": 10
+  },
+  {
+   "month": "2021-04",
+   "commits": 7,
+   "insertions": 802,
+   "deletions": 400,
+   "authors": 2,
+   "fix_commits": 2
+  },
+  {
+   "month": "2021-05",
+   "commits": 9,
+   "insertions": 70,
+   "deletions": 911,
+   "authors": 3,
+   "fix_commits": 3
+  },
+  {
+   "month": "2021-06",
+   "commits": 11,
+   "insertions": 76,
+   "deletions": 51,
+   "authors": 5,
+   "fix_commits": 3
+  },
+  {
+   "month": "2021-07",
+   "commits": 9,
+   "insertions": 31,
+   "deletions": 18,
+   "authors": 3,
+   "fix_commits": 1
+  },
+  {
+   "month": "2021-08",
+   "commits": 8,
+   "insertions": 61,
+   "deletions": 46,
+   "authors": 1,
+   "fix_commits": 3
+  },
+  {
+   "month": "2021-09",
+   "commits": 18,
+   "insertions": 257,
+   "deletions": 300,
+   "authors": 2,
+   "fix_commits": 4
+  },
+  {
+   "month": "2021-10",
+   "commits": 5,
+   "insertions": 56,
+   "deletions": 20,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2021-11",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2021-12",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-01",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-02",
+   "commits": 11,
+   "insertions": 45,
+   "deletions": 35,
+   "authors": 1,
+   "fix_commits": 4
+  },
+  {
+   "month": "2022-03",
+   "commits": 5,
+   "insertions": 28,
+   "deletions": 21,
+   "authors": 3,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-04",
+   "commits": 8,
+   "insertions": 171,
+   "deletions": 35,
+   "authors": 3,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-05",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-06",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-07",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-08",
+   "commits": 1,
+   "insertions": 2,
+   "deletions": 2,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2022-09",
+   "commits": 2,
+   "insertions": 9,
+   "deletions": 4,
+   "authors": 1,
+   "fix_commits": 2
+  },
+  {
+   "month": "2022-10",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-11",
+   "commits": 2,
+   "insertions": 9,
+   "deletions": 1,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2022-12",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-01",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-02",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-03",
+   "commits": 12,
+   "insertions": 451,
+   "deletions": 730,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-04",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-05",
+   "commits": 2,
+   "insertions": 20,
+   "deletions": 8,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2023-06",
+   "commits": 2,
+   "insertions": 187,
+   "deletions": 214,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2023-07",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-08",
+   "commits": 17,
+   "insertions": 471,
+   "deletions": 341,
+   "authors": 2,
+   "fix_commits": 7
+  },
+  {
+   "month": "2023-09",
+   "commits": 2,
+   "insertions": 3,
+   "deletions": 1,
+   "authors": 2,
+   "fix_commits": 2
+  },
+  {
+   "month": "2023-10",
+   "commits": 1,
+   "insertions": 2,
+   "deletions": 2,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2023-11",
+   "commits": 2,
+   "insertions": 90,
+   "deletions": 50,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2023-12",
+   "commits": 1,
+   "insertions": 2,
+   "deletions": 5,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-01",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-02",
+   "commits": 13,
+   "insertions": 145,
+   "deletions": 131,
+   "authors": 1,
+   "fix_commits": 5
+  },
+  {
+   "month": "2024-03",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-04",
+   "commits": 1,
+   "insertions": 24,
+   "deletions": 7,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-05",
+   "commits": 2,
+   "insertions": 23,
+   "deletions": 12,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-06",
+   "commits": 1,
+   "insertions": 6,
+   "deletions": 1,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2024-07",
+   "commits": 2,
+   "insertions": 9,
+   "deletions": 5,
+   "authors": 2,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-08",
+   "commits": 5,
+   "insertions": 23,
+   "deletions": 23,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-09",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2024-10",
+   "commits": 12,
+   "insertions": 89,
+   "deletions": 128,
+   "authors": 1,
+   "fix_commits": 3
+  },
+  {
+   "month": "2024-11",
+   "commits": 5,
+   "insertions": 14,
+   "deletions": 20,
+   "authors": 1,
+   "fix_commits": 3
+  },
+  {
+   "month": "2024-12",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-01",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-02",
+   "commits": 2,
+   "insertions": 6,
+   "deletions": 5,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-03",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-04",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-05",
+   "commits": 1,
+   "insertions": 41,
+   "deletions": 45,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-06",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-07",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-08",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-09",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-10",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-11",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2025-12",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2026-01",
+   "commits": 10,
+   "insertions": 207,
+   "deletions": 285,
+   "authors": 2,
+   "fix_commits": 5
+  },
+  {
+   "month": "2026-02",
+   "commits": 9,
+   "insertions": 148,
+   "deletions": 68,
+   "authors": 5,
+   "fix_commits": 5
+  },
+  {
+   "month": "2026-03",
+   "commits": 0,
+   "insertions": 0,
+   "deletions": 0,
+   "authors": 0,
+   "fix_commits": 0
+  },
+  {
+   "month": "2026-04",
+   "commits": 1,
+   "insertions": 1,
+   "deletions": 1,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2026-05",
+   "commits": 1,
+   "insertions": 106,
+   "deletions": 2,
+   "authors": 1,
+   "fix_commits": 1
+  },
+  {
+   "month": "2026-06",
+   "commits": 27,
+   "insertions": 808,
+   "deletions": 700,
+   "authors": 3,
+   "fix_commits": 4
+  },
+  {
+   "month": "2026-07",
+   "commits": 33,
+   "insertions": 527,
+   "deletions": 240,
+   "authors": 11,
+   "fix_commits": 10
+  },
+  {
+   "month": "2026-08",
+   "commits": 2,
+   "insertions": 7,
+   "deletions": 31,
+   "authors": 1,
+   "fix_commits": 0
+  },
+  {
+   "month": "2026-09",
+   "commits": 4,
+   "insertions": 1370,
+   "deletions": 1927,
+   "authors": 2,
+   "fix_commits": 1
+  }
+ ],
+ "contributors": {
+  "authors": 146,
+  "gini": 0.9003,
+  "bus_factor_50": 1,
+  "bus_factor_80": 2,
+  "top1_share": 0.7305,
+  "top5_share": 0.8699,
+  "top10_share": 0.8968,
+  "lorenz": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0137,
+    0.0011
+   ],
+   [
+    0.0274,
+    0.0022
+   ],
+   [
+    0.0411,
+    0.0033
+   ],
+   [
+    0.0548,
+    0.0044
+   ],
+   [
+    0.0685,
+    0.0055
+   ],
+   [
+    0.0822,
+    0.0066
+   ],
+   [
+    0.0959,
+    0.0077
+   ],
+   [
+    0.1096,
+    0.0088
+   ],
+   [
+    0.1233,
+    0.0099
+   ],
+   [
+    0.137,
+    0.011
+   ],
+   [
+    0.1507,
+    0.0121
+   ],
+   [
+    0.1644,
+    0.0132
+   ],
+   [
+    0.1781,
+    0.0143
+   ],
+   [
+    0.1918,
+    0.0154
+   ],
+   [
+    0.2055,
+    0.0165
+   ],
+   [
+    0.2192,
+    0.0176
+   ],
+   [
+    0.2329,
+    0.0187
+   ],
+   [
+    0.2466,
+    0.0198
+   ],
+   [
+    0.2603,
+    0.0209
+   ],
+   [
+    0.274,
+    0.022
+   ],
+   [
+    0.2877,
+    0.0231
+   ],
+   [
+    0.3014,
+    0.0241
+   ],
+   [
+    0.3151,
+    0.0252
+   ],
+   [
+    0.3288,
+    0.0263
+   ],
+   [
+    0.3425,
+    0.0274
+   ],
+   [
+    0.3562,
+    0.0285
+   ],
+   [
+    0.3699,
+    0.0296
+   ],
+   [
+    0.3836,
+    0.0307
+   ],
+   [
+    0.3973,
+    0.0318
+   ],
+   [
+    0.411,
+    0.0329
+   ],
+   [
+    0.4247,
+    0.034
+   ],
+   [
+    0.4384,
+    0.0351
+   ],
+   [
+    0.4521,
+    0.0362
+   ],
+   [
+    0.4658,
+    0.0373
+   ],
+   [
+    0.4795,
+    0.0384
+   ],
+   [
+    0.4932,
+    0.0395
+   ],
+   [
+    0.5068,
+    0.0406
+   ],
+   [
+    0.5205,
+    0.0417
+   ],
+   [
+    0.5342,
+    0.0428
+   ],
+   [
+    0.5479,
+    0.0439
+   ],
+   [
+    0.5616,
+    0.045
+   ],
+   [
+    0.5753,
+    0.0461
+   ],
+   [
+    0.589,
+    0.0472
+   ],
+   [
+    0.6027,
+    0.0483
+   ],
+   [
+    0.6164,
+    0.0494
+   ],
+   [
+    0.6301,
+    0.0505
+   ],
+   [
+    0.6438,
+    0.0516
+   ],
+   [
+    0.6575,
+    0.0527
+   ],
+   [
+    0.6712,
+    0.0538
+   ],
+   [
+    0.6849,
+    0.0549
+   ],
+   [
+    0.6986,
+    0.056
+   ],
+   [
+    0.7123,
+    0.0576
+   ],
+   [
+    0.726,
+    0.0598
+   ],
+   [
+    0.7397,
+    0.062
+   ],
+   [
+    0.7534,
+    0.0642
+   ],
+   [
+    0.7671,
+    0.0664
+   ],
+   [
+    0.7808,
+    0.0686
+   ],
+   [
+    0.7945,
+    0.0708
+   ],
+   [
+    0.8082,
+    0.073
+   ],
+   [
+    0.8219,
+    0.0752
+   ],
+   [
+    0.8356,
+    0.0774
+   ],
+   [
+    0.8493,
+    0.0796
+   ],
+   [
+    0.863,
+    0.0829
+   ],
+   [
+    0.8767,
+    0.0862
+   ],
+   [
+    0.8904,
+    0.0895
+   ],
+   [
+    0.9041,
+    0.0928
+   ],
+   [
+    0.9178,
+    0.0971
+   ],
+   [
+    0.9315,
+    0.1032
+   ],
+   [
+    0.9452,
+    0.1103
+   ],
+   [
+    0.9589,
+    0.1207
+   ],
+   [
+    0.9726,
+    0.14
+   ],
+   [
+    0.9863,
+    0.1658
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ],
+  "top_authors": [
+   {
+    "name": "Casper da Costa-Luis",
+    "key": "casper da costa luis",
+    "commits": 1331,
+    "insertions": 42867,
+    "deletions": 34938,
+    "share": 0.7305,
+    "first_commit": "2015-06-14",
+    "last_commit": "2026-09-11",
+    "active_days": 4108
+   },
+   {
+    "name": "Stephen L",
+    "key": "stephen l",
+    "commits": 189,
+    "insertions": 5243,
+    "deletions": 1552,
+    "share": 0.1037,
+    "first_commit": "2015-07-12",
+    "last_commit": "2017-01-01",
+    "active_days": 540
+   },
+   {
+    "name": "Kyle Altendorf",
+    "key": "kyle altendorf",
+    "commits": 26,
+    "insertions": 541,
+    "deletions": 423,
+    "share": 0.0143,
+    "first_commit": "2018-08-22",
+    "last_commit": "2019-02-10",
+    "active_days": 173
+   },
+   {
+    "name": "Hadrien Mary",
+    "key": "hadrien mary",
+    "commits": 21,
+    "insertions": 625,
+    "deletions": 303,
+    "share": 0.0115,
+    "first_commit": "2015-06-06",
+    "last_commit": "2015-10-11",
+    "active_days": 128
+   },
+   {
+    "name": "Richard Sheridan",
+    "key": "richard sheridan",
+    "commits": 18,
+    "insertions": 415,
+    "deletions": 162,
+    "share": 0.0099,
+    "first_commit": "2020-07-15",
+    "last_commit": "2020-07-21",
+    "active_days": 7
+   },
+   {
+    "name": "Guangshuo CHEN",
+    "key": "guangshuo chen",
+    "commits": 17,
+    "insertions": 318,
+    "deletions": 87,
+    "share": 0.0093,
+    "first_commit": "2017-10-11",
+    "last_commit": "2018-09-11",
+    "active_days": 336
+   },
+   {
+    "name": "Ivan Ivanov",
+    "key": "ivan ivanov",
+    "commits": 11,
+    "insertions": 109,
+    "deletions": 12,
+    "share": 0.006,
+    "first_commit": "2014-02-03",
+    "last_commit": "2014-02-07",
+    "active_days": 5
+   },
+   {
+    "name": "Mikhail Korobov",
+    "key": "mikhail korobov",
+    "commits": 8,
+    "insertions": 155,
+    "deletions": 108,
+    "share": 0.0044,
+    "first_commit": "2015-04-16",
+    "last_commit": "2015-06-07",
+    "active_days": 53
+   },
+   {
+    "name": "Noam Yorav-Raphael",
+    "key": "noam yorav raphael",
+    "commits": 7,
+    "insertions": 137,
+    "deletions": 16,
+    "share": 0.0038,
+    "first_commit": "2013-10-26",
+    "last_commit": "2014-01-15",
+    "active_days": 82
+   },
+   {
+    "name": "Marcel Bargull",
+    "key": "marcel bargull",
+    "commits": 6,
+    "insertions": 46,
+    "deletions": 30,
+    "share": 0.0033,
+    "first_commit": "2018-03-18",
+    "last_commit": "2018-03-19",
+    "active_days": 2
+   },
+   {
+    "name": "Sherman Siu",
+    "key": "sherman siu",
+    "commits": 6,
+    "insertions": 211,
+    "deletions": 38,
+    "share": 0.0033,
+    "first_commit": "2024-04-29",
+    "last_commit": "2026-07-26",
+    "active_days": 819
+   },
+   {
+    "name": "Nishant Rodrigues",
+    "key": "nishant rodrigues",
+    "commits": 5,
+    "insertions": 125,
+    "deletions": 51,
+    "share": 0.0027,
+    "first_commit": "2020-04-25",
+    "last_commit": "2020-04-26",
+    "active_days": 2
+   },
+   {
+    "name": "richardsheridan",
+    "key": "richardsheridan",
+    "commits": 5,
+    "insertions": 22,
+    "deletions": 32,
+    "share": 0.0027,
+    "first_commit": "2020-10-25",
+    "last_commit": "2021-01-10",
+    "active_days": 78
+   },
+   {
+    "name": "Antony Lee",
+    "key": "antony lee",
+    "commits": 3,
+    "insertions": 69,
+    "deletions": 28,
+    "share": 0.0016,
+    "first_commit": "2019-11-07",
+    "last_commit": "2020-05-02",
+    "active_days": 178
+   },
+   {
+    "name": "Charles Newey",
+    "key": "charles newey",
+    "commits": 3,
+    "insertions": 50,
+    "deletions": 30,
+    "share": 0.0016,
+    "first_commit": "2018-09-18",
+    "last_commit": "2018-09-18",
+    "active_days": 1
+   }
+  ],
+  "new_by_year": {
+   "2013": 2,
+   "2014": 4,
+   "2015": 8,
+   "2016": 16,
+   "2017": 13,
+   "2018": 21,
+   "2019": 17,
+   "2020": 16,
+   "2021": 16,
+   "2022": 6,
+   "2023": 6,
+   "2024": 2,
+   "2026": 19
+  },
+  "active_by_year": {
+   "2013": 2,
+   "2014": 6,
+   "2015": 8,
+   "2016": 19,
+   "2017": 15,
+   "2018": 24,
+   "2019": 22,
+   "2020": 18,
+   "2021": 18,
+   "2022": 7,
+   "2023": 8,
+   "2024": 4,
+   "2025": 1,
+   "2026": 21
+  },
+  "retention": {
+   "recent_share": 0.1438,
+   "one_shot_share": 0.7055
+  }
+ },
+ "churn": {
+  "total_files_touched": 180,
+  "total_churn": 99300,
+  "single_touch_ratio": 0.0333,
+  "top_files": [
+   {
+    "path": "tqdm/_tqdm.py",
+    "commits": 336,
+    "insertions": 4959,
+    "deletions": 4928,
+    "churn": 9887,
+    "authors": 38,
+    "score": 4459.21
+   },
+   {
+    "path": "README.rst",
+    "commits": 315,
+    "insertions": 3491,
+    "deletions": 1705,
+    "churn": 5196,
+    "authors": 26,
+    "score": 3888.19
+   },
+   {
+    "path": "tqdm/tests/tests_tqdm.py",
+    "commits": 228,
+    "insertions": 7544,
+    "deletions": 7512,
+    "churn": 15056,
+    "authors": 21,
+    "score": 3164.22
+   },
+   {
+    "path": "tqdm/std.py",
+    "commits": 154,
+    "insertions": 2649,
+    "deletions": 1116,
+    "churn": 3765,
+    "authors": 22,
+    "score": 1829.34
+   },
+   {
+    "path": ".meta/.readme.rst",
+    "commits": 117,
+    "insertions": 1703,
+    "deletions": 404,
+    "churn": 2107,
+    "authors": 8,
+    "score": 1291.87
+   },
+   {
+    "path": "tox.ini",
+    "commits": 111,
+    "insertions": 497,
+    "deletions": 496,
+    "churn": 993,
+    "authors": 8,
+    "score": 1105.24
+   },
+   {
+    "path": ".travis.yml",
+    "commits": 92,
+    "insertions": 580,
+    "deletions": 584,
+    "churn": 1164,
+    "authors": 5,
+    "score": 937.12
+   },
+   {
+    "path": "Makefile",
+    "commits": 91,
+    "insertions": 437,
+    "deletions": 256,
+    "churn": 693,
+    "authors": 5,
+    "score": 858.93
+   },
+   {
+    "path": "setup.py",
+    "commits": 69,
+    "insertions": 603,
+    "deletions": 594,
+    "churn": 1197,
+    "authors": 10,
+    "score": 705.62
+   },
+   {
+    "path": "tqdm/_utils.py",
+    "commits": 68,
+    "insertions": 538,
+    "deletions": 528,
+    "churn": 1066,
+    "authors": 11,
+    "score": 684.04
+   },
+   {
+    "path": ".github/workflows/test.yml",
+    "commits": 62,
+    "insertions": 502,
+    "deletions": 367,
+    "churn": 869,
+    "authors": 1,
+    "score": 605.42
+   },
+   {
+    "path": "tqdm/tests/tests_perf.py",
+    "commits": 53,
+    "insertions": 1035,
+    "deletions": 1057,
+    "churn": 2092,
+    "authors": 4,
+    "score": 584.66
+   },
+   {
+    "path": "tqdm/utils.py",
+    "commits": 54,
+    "insertions": 833,
+    "deletions": 506,
+    "churn": 1339,
+    "authors": 8,
+    "score": 560.95
+   },
+   {
+    "path": "tests/tests_tqdm.py",
+    "commits": 43,
+    "insertions": 3247,
+    "deletions": 1628,
+    "churn": 4875,
+    "authors": 8,
+    "score": 526.81
+   },
+   {
+    "path": "tqdm/_tqdm_notebook.py",
+    "commits": 47,
+    "insertions": 636,
+    "deletions": 627,
+    "churn": 1263,
+    "authors": 12,
+    "score": 484.28
+   },
+   {
+    "path": "tqdm/tests/tests_main.py",
+    "commits": 44,
+    "insertions": 985,
+    "deletions": 985,
+    "churn": 1970,
+    "authors": 5,
+    "score": 481.57
+   },
+   {
+    "path": "tqdm/notebook.py",
+    "commits": 49,
+    "insertions": 514,
+    "deletions": 197,
+    "churn": 711,
+    "authors": 6,
+    "score": 464.31
+   },
+   {
+    "path": "tqdm/gui.py",
+    "commits": 43,
+    "insertions": 824,
+    "deletions": 645,
+    "churn": 1469,
+    "authors": 4,
+    "score": 452.43
+   },
+   {
+    "path": "CONTRIBUTING.md",
+    "commits": 43,
+    "insertions": 623,
+    "deletions": 252,
+    "churn": 875,
+    "authors": 4,
+    "score": 420.32
+   },
+   {
+    "path": "DEMO.ipynb",
+    "commits": 33,
+    "insertions": 3322,
+    "deletions": 2432,
+    "churn": 5754,
+    "authors": 2,
+    "score": 412.19
+   }
+  ],
+  "top10_churn_share": 0.4141,
+  "entropy": {
+   "mean": 1.136,
+   "median": 0.998,
+   "max": 5.208,
+   "samples": 805
+  },
+  "coupling": [
+   {
+    "a": ".github/ISSUE_TEMPLATE.md",
+    "b": ".github/PULL_REQUEST_TEMPLATE.md",
+    "support": 6,
+    "confidence": 1.0,
+    "lift": 303.67
+   },
+   {
+    "a": "examples/paper.bib",
+    "b": "examples/paper.md",
+    "support": 5,
+    "confidence": 0.833,
+    "lift": 303.67
+   },
+   {
+    "a": "tests.py",
+    "b": "tqdm.py",
+    "support": 3,
+    "confidence": 0.6,
+    "lift": 364.4
+   },
+   {
+    "a": "tqdm/tests/py37_asyncio.py",
+    "b": "tqdm/tests/tests_asyncio.py",
+    "support": 3,
+    "confidence": 0.375,
+    "lift": 227.75
+   },
+   {
+    "a": ".github/workflows/comment-bot.yml",
+    "b": ".github/workflows/post-release.yml",
+    "support": 5,
+    "confidence": 0.833,
+    "lift": 168.7
+   },
+   {
+    "a": "tests/tests_contrib_logging.py",
+    "b": "tqdm/contrib/logging.py",
+    "support": 4,
+    "confidence": 0.8,
+    "lift": 182.2
+   },
+   {
+    "a": "tqdm/dask.py",
+    "b": "tqdm/rich.py",
+    "support": 3,
+    "confidence": 0.75,
+    "lift": 195.21
+   },
+   {
+    "a": "tests/tests_contrib.py",
+    "b": "tests/tests_perf.py",
+    "support": 6,
+    "confidence": 0.857,
+    "lift": 120.13
+   },
+   {
+    "a": "tests/tests_contrib.py",
+    "b": "tests/tests_pandas.py",
+    "support": 5,
+    "confidence": 0.714,
+    "lift": 130.14
+   },
+   {
+    "a": "tests/tests_pandas.py",
+    "b": "tests/tests_version.py",
+    "support": 5,
+    "confidence": 0.5,
+    "lift": 130.14
+   },
+   {
+    "a": "tqdm/tests/tests_concurrent.py",
+    "b": "tqdm/tests/tests_itertools.py",
+    "support": 3,
+    "confidence": 0.333,
+    "lift": 151.83
+   },
+   {
+    "a": "tqdm/tests/tests_contrib.py",
+    "b": "tqdm/tests/tests_itertools.py",
+    "support": 3,
+    "confidence": 0.333,
+    "lift": 151.83
+   },
+   {
+    "a": "tests/tests_keras.py",
+    "b": "tests/tests_perf.py",
+    "support": 8,
+    "confidence": 0.667,
+    "lift": 93.44
+   },
+   {
+    "a": "tqdm/contrib/discord.py",
+    "b": "tqdm/contrib/telegram.py",
+    "support": 23,
+    "confidence": 0.885,
+    "lift": 64.47
+   },
+   {
+    "a": "tqdm/tests/tests_concurrent.py",
+    "b": "tqdm/tests/tests_contrib.py",
+    "support": 5,
+    "confidence": 0.556,
+    "lift": 112.47
+   }
+  ]
+ },
+ "quality": {
+  "population": 1822,
+  "category_counts": {
+   "fix": 458,
+   "other": 303,
+   "test": 264,
+   "refactor": 247,
+   "docs": 245,
+   "feat": 170,
+   "ci": 49,
+   "build": 41,
+   "revert": 21,
+   "chore": 9,
+   "style": 9,
+   "perf": 6
+  },
+  "category_ratios": {
+   "feat": 0.0933,
+   "docs": 0.1345,
+   "refactor": 0.1356,
+   "other": 0.1663,
+   "fix": 0.2514,
+   "chore": 0.0049,
+   "test": 0.1449,
+   "build": 0.0225,
+   "revert": 0.0115,
+   "style": 0.0049,
+   "perf": 0.0033,
+   "ci": 0.0269
+  },
+  "fix_commits": 458,
+  "fix_ratio": 0.2514,
+  "feat_ratio": 0.0933,
+  "revert_ratio": 0.0115,
+  "conventional_ratio": 0.0516,
+  "test_touch_ratio": 0.2613,
+  "doc_touch_ratio": 0.2261,
+  "avg_churn": 54.5,
+  "median_churn": 14.0,
+  "large_commit_ratio": 0.0143,
+  "avg_subject_length": 30.38
+ },
+ "health": {
+  "score": 58.6,
+  "grade": "C",
+  "dimensions": [
+   {
+    "key": "activity",
+    "name": "活跃度",
+    "score": 43.5,
+    "weight": 0.3
+   },
+   {
+    "key": "contributors",
+    "name": "贡献者健康",
+    "score": 17.5,
+    "weight": 0.25
+   },
+   {
+    "key": "maintenance",
+    "name": "维护规范性",
+    "score": 79.2,
+    "weight": 0.15
+   },
+   {
+    "key": "stability",
+    "name": "代码稳定性",
+    "score": 95.1,
+    "weight": 0.15
+   },
+   {
+    "key": "release",
+    "name": "迭代节奏",
+    "score": 100.0,
+    "weight": 0.15
+   }
+  ],
+  "weights": {
+   "activity": 0.3,
+   "contributors": 0.25,
+   "maintenance": 0.15,
+   "stability": 0.15,
+   "release": 0.15
+  }
+ }
+}
