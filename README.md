@@ -1,13 +1,9 @@
-> **当前仓库状态（李响负责部分）**
->
-> 本仓库当前仅包含组长李响负责的模块：Git 采集与缓存（`evoscope/mining/`）、分析编排与持久化（`evoscope/analysis/`）、命令行入口（`evoscope/cli.py`、`evoscope/demo.py`）以及共享数据模型（`evoscope/models.py`）。`metrics/`、`web/`、`tests/`、`report/`、实验数据和部署配置由其他组员在后续提交中补充；待这些模块合入后，下列安装与运行命令即可完整使用。
-
 # OSS-EvoScope
 
 > 开源软件仓库演化规律分析与可视化平台  
 > Open-Source Repository Evolution Analysis Platform
 
-[![CI](https://github.com/your-org/oss-evosope/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/oss-evosope/actions/workflows/ci.yml)
+[![CI](https://github.com/leoshine777/oss-evosope/actions/workflows/ci.yml/badge.svg)](https://github.com/leoshine777/oss-evosope/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-3776AB.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -32,7 +28,7 @@ OSS-EvoScope 以本地 Git 仓库为数据源，自动提取提交历史与文�
 环境要求：Python 3.9+、Git 2.28+。
 
 ```bash
-git clone https://github.com/your-org/oss-evosope.git
+git clone https://github.com/leoshine777/oss-evosope.git
 cd oss-evosope
 
 python -m venv .venv
