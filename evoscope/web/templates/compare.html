@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}横向对比{% endblock %}
+{% block content %}
+<section class="section-head">
+  <h1>仓库横向对比</h1>
+  <p>同一套指标定义下比较不同规模、不同生命周期的开源项目，识别活跃度与治理结构的差异。</p>
+</section>
+
+{% if rows %}
+<div class="panel">
+  <div class="panel-head"><h2>关键指标对比</h2><span class="panel-note">{{ rows|length }} 个仓库</span></div>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>仓库</th><th class="num">提交</th><th class="num">贡献者</th><th class="num">巴士因子</th>
+          <th class="num">基尼系数</th><th class="num">修复占比</th><th class="num">测试覆盖提交</th>
+          <th class="num">近 12 个月</th><th class="num">健康度</th><th>等级</th>
+        </tr>
+      </thead>
+      <tbody>
+      {% for row in rows %}
+        <tr>
+          <td><a href="{{ url_for('repo_detail', name=row.name) }}">{{ row.name }}</a></td>
+          <td class="num">{{ row.commits | num }}</td>
+          <td class="num">{{ row.authors | num }}</td>
+          <td class="num">{{ row.bus_factor }}</td>
+          <td class="num">{{ row.gini }}</td>
+          <td class="num">{{ row.fix_ratio | pct }}</td>
+          <td class="num">{{ row.test_touch_ratio | pct }}</td>
+          <td class="num">{{ row.recent_12m_commits | num }}</td>
+          <td class="num">{{ row.health }}</td>
+          <td><span class="badge grade-{{ row.grade }}">{{ row.grade }}</span></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="panel-grid">
+  <section class="panel panel-span-2">
+    <div class="panel-head"><h2>健康度与活跃度</h2><span class="panel-note">气泡大小表示贡献者人数</span></div>
+    <div id="chart-compare" class="chart chart-lg"></div>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>指标解读</h2></div>
+    <ul class="note-list">
+      <li><strong>巴士因子</strong>：覆盖 50% 提交所需的最少贡献者数，越高越不易因人员流失而停摆。</li>
+      <li><strong>基尼系数</strong>：贡献分布的集中程度，0 表示完全均衡。</li>
+      <li><strong>修复占比</strong>：提交信息被判定为缺陷修复的比例，反映维护阶段特征。</li>
+      <li><strong>健康度</strong>：五维加权启发式评分，仅用于相对比较。</li>
+    </ul>
+  </section>
+</div>
+{% else %}
+<div class="empty-state"><h2>暂无对比数据</h2><p>请先将多个仓库的分析结果写入 data/analysis 目录。</p></div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+  window.EVOSCOPE_ROWS = {{ rows | tojson }};
+  document.addEventListener('DOMContentLoaded', function () {
+    if (window.EvoScope && window.EVOSCOPE_ROWS.length) {
+      EvoScope.renderCompare('chart-compare', window.EVOSCOPE_ROWS);
+    }
+  });
+</script>
+{% endblock %}
