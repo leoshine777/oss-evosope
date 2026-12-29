@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}仓库概览{% endblock %}
+{% block content %}
+<section class="hero">
+  <div>
+    <p class="eyebrow">REPOSITORY EVOLUTION INTELLIGENCE</p>
+    <h1>用数据读懂开源项目的<br>演化规律</h1>
+    <p class="hero-sub">从 Git 提交历史中提取活跃度、贡献者结构、代码变更与维护质量，
+      为开源项目的健康度评估提供可解释的量化依据。</p>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-value">{{ cards|length }}</span>
+      <span class="hero-stat-label">已分析仓库</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-value">{{ cards | sum(attribute='commits') | num }}</span>
+      <span class="hero-stat-label">纳入统计提交</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-value">{{ cards | sum(attribute='authors') | num }}</span>
+      <span class="hero-stat-label">贡献者身份</span>
+    </div>
+  </div>
+</section>
+
+{% if cards %}
+<section class="section-head">
+  <h2>仓库健康度总览</h2>
+  <p>健康度由活跃度、贡献者健康、维护规范性、代码稳定性与迭代节奏五个维度加权得到。</p>
+</section>
+
+<div id="overview-chart" class="chart-panel chart-panel-wide chart"></div>
+
+<div class="cards">
+  {% for card in cards %}
+  <a class="repo-card" href="{{ url_for('repo_detail', name=card.name) }}">
+    <div class="repo-card-head">
+      <div>
+        <h3>{{ card.name }}</h3>
+        <span class="repo-lang">{{ card.language }}</span>
+      </div>
+      <div class="score-ring grade-{{ card.grade }}" style="--score: {{ card.health }}">
+        <span>{{ card.health }}</span>
+        <small>{{ card.grade }}</small>
+      </div>
+    </div>
+    <div class="repo-card-stats">
+      <div><strong>{{ card.commits | num }}</strong><span>提交</span></div>
+      <div><strong>{{ card.authors | num }}</strong><span>贡献者</span></div>
+      <div><strong>{{ card.span_years }}</strong><span>年历史</span></div>
+    </div>
+    <div class="repo-card-foot">
+      <span>近 12 个月 {{ card.recent_12m }} 次提交</span>
+      <span>{{ card.last_commit }}</span>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+  <h2>还没有分析数据</h2>
+  <p>先运行命令 <code>python -m evoscope scan --repo &lt;仓库路径&gt; --out data/analysis</code>，
+  然后刷新本页面。</p>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+  window.EVOSCOPE_CARDS = {{ cards | tojson }};
+  document.addEventListener('DOMContentLoaded', function () {
+    if (window.EvoScope && window.EVOSCOPE_CARDS.length) {
+      EvoScope.renderOverview('overview-chart', window.EVOSCOPE_CARDS);
+    }
+  });
+</script>
+{% endblock %}

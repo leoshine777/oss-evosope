@@ -47,5 +47,10 @@ Issues = "https://github.com/leoshine777/oss-evosope/issues"
 packages = [
   "evoscope",
   "evoscope.mining",
+  "evoscope.metrics",
   "evoscope.analysis",
+  "evoscope.web",
 ]
+
+[tool.setuptools.package-data]
+"evoscope.web" = ["templates/*.html", "static/*", "static/vendor/*"]
